@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.8 — 2026-12-01
+
+Dependency cascade: pins campus-common v0.5.2 (standardized production
+detail policy + UPSTREAM_GRANT_REVOKED; campus-common#13). No model
+code changes.
+
 ## 0.2.6 — 2026-11-23
 
 `VenueBooking.status` (campus#1217): the approval-lifecycle field —
